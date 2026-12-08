@@ -3,9 +3,8 @@
 // ============================================================================
 
 window.ECO_GARDEN_CONFIG = {
-  // 1. Google Apps Script Web App URL (Ism + Telefon + "Eco Garden Denov" loyiha nomi bilan tushadi)
-  GOOGLE_SHEETS_WEB_APP_URL:
-    "https://script.google.com/macros/s/AKfycbz0NAWn-3oLcIUUNyu_ax2d3dsywWqYJKy59PmePY44dJP2_TNXTlmBHTYezcOfvq_A/exec",
+  // 1. Eco Garden Denov uchun ALOHIDA yangi Google Sheets Web App URL manzili
+  GOOGLE_SHEETS_WEB_APP_URL: "",
 
   // 2. Loyiha nomi (Google Sheets "Loyiha" ustuniga tushadigan qiymat)
   PROJECT_NAME: "Eco Garden Denov",
